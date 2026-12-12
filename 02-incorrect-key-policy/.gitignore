@@ -1,0 +1,17 @@
+evidence/
+
+key-policy-healthy.json
+key-policy-faulty.json
+app-role-trust.json
+app-role-policy.json
+lab02-resources.env
+
+plaintext.txt
+ciphertext.bin
+decrypted.txt
+
+.env
+.env.*
+*.pem
+*.key
+*.log
