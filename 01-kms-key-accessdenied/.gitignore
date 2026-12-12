@@ -1,0 +1,20 @@
+# Private lab evidence and temporary credentials
+evidence/
+
+# Generated configuration
+role-trust.json
+policy-healthy.json
+policy-faulty.json
+lab01-resources.env
+
+# Local test material
+plaintext.txt
+ciphertext.bin
+decrypted.txt
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.log
