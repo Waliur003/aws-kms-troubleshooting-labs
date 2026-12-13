@@ -1,0 +1,15 @@
+evidence/
+
+role-trust.json
+app-policy.json
+lab04-resources.env
+
+plaintext.txt
+decrypted.txt
+ciphertext.bin
+
+.env
+.env.*
+*.pem
+*.key
+*.log
