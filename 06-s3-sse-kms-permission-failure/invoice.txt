@@ -1,0 +1,5 @@
+Invoice ID: INV-6001
+Customer: Test Customer
+Amount: 250 USD
+Environment: KMS Lab 06
+Status: HEALTHY
