@@ -1,0 +1,5 @@
+Order ID: ORD-7003
+Application: OrderService
+KMS Key Owner: Account A
+Application Account: Account B
+Status: RECOVERY
