@@ -1,0 +1,5 @@
+Order ID: ORD-10002
+Application: OrderService
+Environment: Production
+OrderType: Customer
+Status: RECOVERY
