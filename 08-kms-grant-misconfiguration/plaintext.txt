@@ -1,0 +1,3 @@
+Order ID: ORD-8003
+Application: OrderService
+Status: GRANT_REVOKED
